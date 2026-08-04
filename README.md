@@ -1,2 +1,1 @@
-# Ist 
-jjj
+import turtle
